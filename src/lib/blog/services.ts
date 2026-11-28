@@ -3,6 +3,17 @@ import { buildWhatsappUrl } from "@/lib/site-data";
 import type { BlogCategoryId } from "./categories";
 
 export const dentalServices = {
+  avaliacao: {
+    id: "avaliacao",
+    label: "Avaliação odontológica",
+    category: "saude-bucal",
+    landingPage: "/dentista-no-recreio/",
+    professionalId: "marcia",
+    ctaTitle: "Quer marcar sua primeira avaliação?",
+    ctaDescription: "Converse com a clínica para escolher um horário e confirmar as orientações para a sua visita.",
+    ctaLinkLabel: "Conhecer a clínica e os profissionais",
+    whatsappMessage: "Olá, encontrei a Clínica Odontológica Barra Bonita pelo blog e gostaria de agendar minha primeira avaliação odontológica.",
+  },
   implante: {
     id: "implante",
     label: "Implante dentário",
